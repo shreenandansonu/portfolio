@@ -1035,6 +1035,13 @@ section {
     border-top: 1px solid var(--glass-border);
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
 .date {
     font-family: var(--font-mono);
     font-size: 0.75rem;
